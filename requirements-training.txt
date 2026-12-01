@@ -1,0 +1,7 @@
+ultralytics>=8.4.178
+opencv-python>=4.10
+scikit-learn>=1.4
+PyYAML>=6.0
+onnx>=1.16
+onnxslim>=0.1.99
+onnxruntime>=1.20

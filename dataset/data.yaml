@@ -1,0 +1,7 @@
+# Portable reference only. train.py/evaluate.py regenerate a machine-local YAML.
+path: .
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: defect
