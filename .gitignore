@@ -1,9 +1,19 @@
+# Environments & caches
 .venv/
 venv/
 __pycache__/
 *.py[cod]
+*.egg-info/
 .ipynb_checkpoints/
+*.cache
 .env
 *.log
+
+# Generated outputs & runs
 outputs/
 runs/
+configs/
+
+# OS files
+.DS_Store
+Thumbs.db
